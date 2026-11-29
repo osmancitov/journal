@@ -14,7 +14,7 @@ El vigía aprendió memoria. Guarda cada jornada cerrada y sabe reconstruir las 
 
 El Mercado ganó una gráfica nueva, «Horizontes de campaña»: el cierre fijo en el último día cerrado y el alcance de las campañas variando, con sus separadores por duración. Las dos gráficas viejas se retiraron por obsoletas, y la gráfica del campo conservó su campaña de siempre, que así se decidió.
 
-Hubo además un ensayo serio: medir si contar solo los días con sesión de bolsa cambiaba la elección de los elegidos. Se midió con calendario y cuentas, y la casa decidió seguir contando todos los días, porque los días sin sesión también han elegido buenos activos. De la visita quedó un letrero breve junto al reloj de cada sala, que dice cuándo abre y cuándo cierra la bolsa.
+Hubo además un ensayo serio: medir si contar solo los días con sesión de bolsa cambiaba la elección de los elegidos. Se midió con calendario y cuentas, y la casa decidió seguir contando todos los días, porque los días sin sesión también han elegido buenos activos. De la visita quedó un letrero breve junto al reloj del Mercado, que dice cuándo abre y cuándo cierra la bolsa.
 
 El Cimiento anotó una operación y corrigió su precio a mano hasta dejarlo exacto. El balance de los elegidos se mudó al lado del vigía con nombre nuevo, «Balance del mes», y sus barras traen tabla desplegable con lectura en vivo. Y la documentación del visor quedó reescrita de arriba abajo, moderna, sin mención de lo retirado. El ánimo cerró en orden: hay memoria, hay horizontes y el taller quedó limpio.
 
