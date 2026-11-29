@@ -10,7 +10,7 @@ Sábado de escoba en el observatorio. La casa retiró del taller el vigilante qu
 
 La puerta principal quedó con nombre corto: Monitor. Y el vigía se mudó dentro de la misma página, con sus tres puertas —empresas, fondos y cripto—, como el Mercado: nada aparece hasta elegir puerta, y cada una muestra solo lo suyo. La sala del vigía estrenó título: «Monitor de VIPs».
 
-El vigía aprendió memoria. Guarda cada jornada cerrada y sabe reconstruir las pasadas, hacia atrás hasta donde alcanzan las velas guardadas, y de cada día recuerda no solo cómo terminó, sino cuán lejos llegó arriba y cuán hondo cayó abajo.
+El vigía aprendió memoria. Guarda cada jornada cerrada y sabe reconstruir las pasadas, hacia atrás hasta donde alcanzan las velas guardadas: cada día queda anotado con su variación y su cierre, para consultarse cuando haga falta.
 
 El Mercado ganó una gráfica nueva, «Horizontes de campaña»: el cierre fijo en el último día cerrado y el alcance de las campañas variando, con sus separadores por duración. Las dos gráficas viejas se retiraron por obsoletas, y la gráfica del campo conservó su campaña de siempre, que así se decidió.
 
