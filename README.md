@@ -9,6 +9,7 @@ En Debian, el journal de systemd guarda mensajes del sistema: `systemd-journald`
 ## Entradas
 
 
+- [Fondos, miedo, enlaces y cuadre](md/261202_fondos-miedo-enlaces-y-cuadre.md) · [HTML](https://osmancitov.github.io/journal/html/261202_fondos-miedo-enlaces-y-cuadre.html) · Miércoles 2 de diciembre de 2026.
 - [Academia, mareas, promedios y espejos](md/261201_academia-mareas-promedios-y-espejos.md) · [HTML](https://osmancitov.github.io/journal/html/261201_academia-mareas-promedios-y-espejos.html) · Martes 1 de diciembre de 2026.
 - [Listas, relieve, catálogo y apertura](md/261130_listas-relieve-catalogo-y-apertura.md) · [HTML](https://osmancitov.github.io/journal/html/261130_listas-relieve-catalogo-y-apertura.html) · Lunes 30 de noviembre de 2026.
 - [Teclas, sombreado, proyección y poda](md/261129_teclas-sombreado-proyeccion-y-poda.md) · [HTML](https://osmancitov.github.io/journal/html/261129_teclas-sombreado-proyeccion-y-poda.html) · Domingo 29 de noviembre de 2026: domingo de compostura —la variación conserva su canal con marcas de borde y sombrea los días sin sesión, el vigía suelta sus letreros, la lista se recorre con el teclado, la proyección de la jornada corre sola por primera vez y la poda unifica portadas y documentos—.
