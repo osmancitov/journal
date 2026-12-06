@@ -9,6 +9,7 @@ En Debian, el journal de systemd guarda mensajes del sistema: `systemd-journald`
 ## Entradas
 
 
+- [Ejes, bandas, ventanas y compás](md/261205_ejes-bandas-ventanas-y-compas.md) · [HTML](https://osmancitov.github.io/journal/html/261205_ejes-bandas-ventanas-y-compas.html) · Sábado 5 de diciembre de 2026.
 - [Erosión, conos, espejos y marinerito](md/261204_erosion-conos-espejos-y-marinerito.md) · [HTML](https://osmancitov.github.io/journal/html/261204_erosion-conos-espejos-y-marinerito.html) · Viernes 4 de diciembre de 2026.
 - [Mareas, reloj, cociente y estrellas](md/261203_mareas-reloj-cociente-y-estrellas.md) · [HTML](https://osmancitov.github.io/journal/html/261203_mareas-reloj-cociente-y-estrellas.html) · Jueves 3 de diciembre de 2026.
 - [Fondos, miedo, enlaces y cuadre](md/261202_fondos-miedo-enlaces-y-cuadre.md) · [HTML](https://osmancitov.github.io/journal/html/261202_fondos-miedo-enlaces-y-cuadre.html) · Miércoles 2 de diciembre de 2026.
