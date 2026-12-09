@@ -9,6 +9,7 @@ En Debian, el journal de systemd guarda mensajes del sistema: `systemd-journald`
 ## Entradas
 
 
+- [Relevo, asiento, estudio y cátedra](md/261208_relevo-asiento-estudio-y-catedra.md) · [HTML](https://osmancitov.github.io/journal/html/261208_relevo-asiento-estudio-y-catedra.html) · Martes 8 de diciembre de 2026.
 - [Teléfonos, latido, voz y espera](md/261207_telefonos-latido-voz-y-espera.md) · [HTML](https://osmancitov.github.io/journal/html/261207_telefonos-latido-voz-y-espera.html) · Lunes 7 de diciembre de 2026.
 - [Piso, tope, vigía y timón](md/261206_piso-tope-vigia-y-timon.md) · [HTML](https://osmancitov.github.io/journal/html/261206_piso-tope-vigia-y-timon.html) · Domingo 6 de diciembre de 2026.
 - [Ejes, bandas, ventanas y compás](md/261205_ejes-bandas-ventanas-y-compas.md) · [HTML](https://osmancitov.github.io/journal/html/261205_ejes-bandas-ventanas-y-compas.html) · Sábado 5 de diciembre de 2026.
