@@ -9,6 +9,7 @@ En Debian, el journal de systemd guarda mensajes del sistema: `systemd-journald`
 ## Entradas
 
 
+- [Hora, pulso, rebote y palabra](md/261210_hora-pulso-rebote-y-palabra.md) · [HTML](https://osmancitov.github.io/journal/html/261210_hora-pulso-rebote-y-palabra.html) · Jueves 10 de diciembre de 2026.
 - [Cauce, banda, espejo y vela](md/261209_cauce-banda-espejo-y-vela.md) · [HTML](https://osmancitov.github.io/journal/html/261209_cauce-banda-espejo-y-vela.html) · Miércoles 9 de diciembre de 2026.
 - [Relevo, asiento, estudio y cátedra](md/261208_relevo-asiento-estudio-y-catedra.md) · [HTML](https://osmancitov.github.io/journal/html/261208_relevo-asiento-estudio-y-catedra.html) · Martes 8 de diciembre de 2026.
 - [Teléfonos, latido, voz y espera](md/261207_telefonos-latido-voz-y-espera.md) · [HTML](https://osmancitov.github.io/journal/html/261207_telefonos-latido-voz-y-espera.html) · Lunes 7 de diciembre de 2026.
