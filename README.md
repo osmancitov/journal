@@ -9,6 +9,7 @@ En Debian, el journal de systemd guarda mensajes del sistema: `systemd-journald`
 ## Entradas
 
 
+- [Pruebas, registro, ciclo y lectura](md/261216_pruebas-registro-ciclo-y-lectura.md) · [HTML](https://osmancitov.github.io/journal/html/261216_pruebas-registro-ciclo-y-lectura.html) · Miércoles 16 de diciembre de 2026.
 - [Ciclos, curvas, mechas y épocas](md/261215_ciclos-curvas-mechas-y-epocas.md) · [HTML](https://osmancitov.github.io/journal/html/261215_ciclos-curvas-mechas-y-epocas.html) · Martes 15 de diciembre de 2026.
 - [Compra, reporte, curva y cero](md/261214_compra-reporte-curva-y-cero.md) · [HTML](https://osmancitov.github.io/journal/html/261214_compra-reporte-curva-y-cero.html) · Lunes 14 de diciembre de 2026.
 - [Mundos, espejismo, muestra y acta](md/261213_mundos-espejismo-muestra-y-acta.md) · [HTML](https://osmancitov.github.io/journal/html/261213_mundos-espejismo-muestra-y-acta.html) · Domingo 13 de diciembre de 2026.
