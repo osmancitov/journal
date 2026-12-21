@@ -9,6 +9,7 @@ En Debian, el journal de systemd guarda mensajes del sistema: `systemd-journald`
 ## Entradas
 
 
+- [Capítulos, escala, déficit y registro](md/261220_capitulos-escala-deficit-y-registro.md) · [HTML](https://osmancitov.github.io/journal/html/261220_capitulos-escala-deficit-y-registro.html) · Domingo 20 de diciembre de 2026.
 - [Fricción, cola, franja y déficit](md/261219_friccion-cola-franja-y-deficit.md) · [HTML](https://osmancitov.github.io/journal/html/261219_friccion-cola-franja-y-deficit.html) · Sábado 19 de diciembre de 2026.
 - [Cola, banda, pares y oficio](md/261218_cola-banda-pares-y-oficio.md) · [HTML](https://osmancitov.github.io/journal/html/261218_cola-banda-pares-y-oficio.html) · Viernes 18 de diciembre de 2026.
 - [Fantasma, suelo, ciclo y prueba](md/261217_fantasma-suelo-ciclo-y-prueba.md) · [HTML](https://osmancitov.github.io/journal/html/261217_fantasma-suelo-ciclo-y-prueba.html) · Jueves 17 de diciembre de 2026.
