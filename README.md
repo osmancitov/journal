@@ -9,6 +9,7 @@ En Debian, el journal de systemd guarda mensajes del sistema: `systemd-journald`
 ## Entradas
 
 
+- [Reloj, ronda, costumbre y poda](md/261223_reloj-ronda-costumbre-y-poda.md) · [HTML](https://osmancitov.github.io/journal/html/261223_reloj-ronda-costumbre-y-poda.html) · Miércoles 23 de diciembre de 2026.
 - [Ronda, reloj, duplicado y cierre](md/261222_ronda-reloj-duplicado-y-cierre.md) · [HTML](https://osmancitov.github.io/journal/html/261222_ronda-reloj-duplicado-y-cierre.html) · Martes 22 de diciembre de 2026.
 - [Salidas, fichas, escala y reloj](md/261221_salidas-fichas-escala-y-reloj.md) · [HTML](https://osmancitov.github.io/journal/html/261221_salidas-fichas-escala-y-reloj.html) · Lunes 21 de diciembre de 2026.
 - [Capítulos, escala, déficit y registro](md/261220_capitulos-escala-deficit-y-registro.md) · [HTML](https://osmancitov.github.io/journal/html/261220_capitulos-escala-deficit-y-registro.html) · Domingo 20 de diciembre de 2026.
