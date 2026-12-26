@@ -9,6 +9,7 @@ En Debian, el journal de systemd guarda mensajes del sistema: `systemd-journald`
 ## Entradas
 
 
+- [Marea, dormidos, curva y vuelta](md/261225_marea-dormidos-curva-y-vuelta.md) · [HTML](https://osmancitov.github.io/journal/html/261225_marea-dormidos-curva-y-vuelta.html) · Viernes 25 de diciembre de 2026.
 - [Auditoría, capítulo, firma y víspera](md/261224_auditoria-capitulo-firma-y-vispera.md) · [HTML](https://osmancitov.github.io/journal/html/261224_auditoria-capitulo-firma-y-vispera.html) · Jueves 24 de diciembre de 2026.
 - [Reloj, ronda, costumbre y poda](md/261223_reloj-ronda-costumbre-y-poda.md) · [HTML](https://osmancitov.github.io/journal/html/261223_reloj-ronda-costumbre-y-poda.html) · Miércoles 23 de diciembre de 2026.
 - [Ronda, reloj, duplicado y cierre](md/261222_ronda-reloj-duplicado-y-cierre.md) · [HTML](https://osmancitov.github.io/journal/html/261222_ronda-reloj-duplicado-y-cierre.html) · Martes 22 de diciembre de 2026.
