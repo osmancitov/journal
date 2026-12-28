@@ -9,6 +9,7 @@ En Debian, el journal de systemd guarda mensajes del sistema: `systemd-journald`
 ## Entradas
 
 
+- [Montaña, aliento, color y memoria](md/261227_montana-aliento-color-y-memoria.md) · [HTML](https://osmancitov.github.io/journal/html/261227_montana-aliento-color-y-memoria.html) · Domingo 27 de diciembre de 2026.
 - [Gráficas, tipos, pruebas y orilla](md/261226_graficas-tipos-pruebas-y-orilla.md) · [HTML](https://osmancitov.github.io/journal/html/261226_graficas-tipos-pruebas-y-orilla.html) · Sábado 26 de diciembre de 2026.
 - [Marea, dormidos, curva y vuelta](md/261225_marea-dormidos-curva-y-vuelta.md) · [HTML](https://osmancitov.github.io/journal/html/261225_marea-dormidos-curva-y-vuelta.html) · Viernes 25 de diciembre de 2026.
 - [Auditoría, capítulo, firma y víspera](md/261224_auditoria-capitulo-firma-y-vispera.md) · [HTML](https://osmancitov.github.io/journal/html/261224_auditoria-capitulo-firma-y-vispera.html) · Jueves 24 de diciembre de 2026.
