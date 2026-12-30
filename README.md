@@ -9,6 +9,7 @@ En Debian, el journal de systemd guarda mensajes del sistema: `systemd-journald`
 ## Entradas
 
 
+- [Menú, modo, aviso y píldora](md/261229_menu-modo-aviso-y-pildora.md) · [HTML](https://osmancitov.github.io/journal/html/261229_menu-modo-aviso-y-pildora.html) · Martes 29 de diciembre de 2026.
 - [Ciclos, apertura, cuenta y voz](md/261228_ciclos-apertura-cuenta-y-voz.md) · [HTML](https://osmancitov.github.io/journal/html/261228_ciclos-apertura-cuenta-y-voz.html) · Lunes 28 de diciembre de 2026.
 - [Montaña, aliento, color y memoria](md/261227_montana-aliento-color-y-memoria.md) · [HTML](https://osmancitov.github.io/journal/html/261227_montana-aliento-color-y-memoria.html) · Domingo 27 de diciembre de 2026.
 - [Gráficas, tipos, pruebas y orilla](md/261226_graficas-tipos-pruebas-y-orilla.md) · [HTML](https://osmancitov.github.io/journal/html/261226_graficas-tipos-pruebas-y-orilla.html) · Sábado 26 de diciembre de 2026.
