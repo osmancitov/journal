@@ -9,6 +9,7 @@ En Debian, el journal de systemd guarda mensajes del sistema: `systemd-journald`
 ## Entradas
 
 
+- [Cita, sigma, excepción y víspera](md/261231_cita-sigma-excepcion-y-vispera.md) · [HTML](https://osmancitov.github.io/journal/html/261231_cita-sigma-excepcion-y-vispera.html) · Jueves 31 de diciembre de 2026.
 - [Marca, umbral, menú y poda](md/261230_marca-umbral-menu-y-poda.md) · [HTML](https://osmancitov.github.io/journal/html/261230_marca-umbral-menu-y-poda.html) · Miércoles 30 de diciembre de 2026.
 - [Menú, modo, aviso y píldora](md/261229_menu-modo-aviso-y-pildora.md) · [HTML](https://osmancitov.github.io/journal/html/261229_menu-modo-aviso-y-pildora.html) · Martes 29 de diciembre de 2026.
 - [Ciclos, apertura, cuenta y voz](md/261228_ciclos-apertura-cuenta-y-voz.md) · [HTML](https://osmancitov.github.io/journal/html/261228_ciclos-apertura-cuenta-y-voz.html) · Lunes 28 de diciembre de 2026.
